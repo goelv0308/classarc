@@ -27,7 +27,7 @@ See [`SUPABASE_SETUP.md`](./SUPABASE_SETUP.md) for the step-by-step guide to:
 1. Run [`supabase/schema.sql`](./supabase/schema.sql) in your Supabase SQL Editor.
 2. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (via `.env` or **Admin Studio → Supabase Setup**).
 3. Promote your account to `admin`.
-4. Deploy live on **Vercel** or **Netlify**.
+4. Deploy live on **Google (Firebase Hosting / Cloud Run)** — see [`GOOGLE_DEPLOY.md`](./GOOGLE_DEPLOY.md) — or **Vercel / Netlify**.
 
 ## Tech Stack
 - React 19 + Vite
